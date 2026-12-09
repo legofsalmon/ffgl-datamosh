@@ -9,6 +9,28 @@ Two FFGL plugins that simulate datamoshing in Resolume, over a shared render cor
 
 ---
 
+## 1.0.1 — the mask is a gradient
+
+A small release: one fix you can see, one control removed that never did
+anything. Compositions saved with 1.0.0 open unchanged, and the licence or
+trial on this computer carries straight over.
+
+- **Mask Amount is a gradient, not a key on near-white.** A mid-grey mask used
+  to lose its hold within a few frames, so only areas a whisker from white held
+  anything. The mask now scales how *long* the hold lasts: mid-grey holds for
+  about a quarter as long as white, and it behaves the same at 30 fps as at 60.
+  Mask Amount 0 renders exactly as before, and black footage at full Mask
+  Amount still moshes nowhere. One visible difference: when the mask goes dark
+  under a held region, the hold lets go over a few frames instead of on the
+  next one.
+- **Mosh Transplant no longer shows the `mixVal` slider.** Nothing ever read
+  it. It is hidden, not removed, so saved compositions keep their settings.
+
+This fix is verified by the automated suite (109 tests, headless OpenGL), not
+yet by eye in Resolume. Rehearse a masked look before you put it in a show.
+
+---
+
 ## 1.0.0 — the first licensed release
 
 Datamosh now needs a licence key or a free trial from
