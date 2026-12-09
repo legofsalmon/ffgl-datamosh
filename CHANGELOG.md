@@ -6,6 +6,8 @@ Notable changes to ffgl-datamosh. Format follows
 
 ## [Unreleased]
 
+## [1.0.1] — 2026-12-09
+
 ### Fixed
 
 - **Mask Amount is a gradient, not a key on near-white.** The mask was a
@@ -779,7 +781,8 @@ Two defects caught in review before release, both of which fail silently:
   Resolume then silently will not load them; the install notes carry the
   `xattr -dr com.apple.quarantine` fix.
 
-[Unreleased]: https://github.com/legofsalmon/ffgl-datamosh/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/legofsalmon/ffgl-datamosh/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/legofsalmon/ffgl-datamosh/releases/tag/v1.0.1
 [1.0.0]: https://github.com/legofsalmon/ffgl-datamosh/releases/tag/v1.0.0
 [0.3.0]: https://github.com/legofsalmon/ffgl-datamosh/releases/tag/v0.3.0
 [0.2.0]: https://github.com/legofsalmon/ffgl-datamosh/releases/tag/v0.2.0
